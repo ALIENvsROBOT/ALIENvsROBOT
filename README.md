@@ -10,14 +10,6 @@
 </div>
 
 
-<p align="center">
-  <img 
-    src="https://github.com/ALIENvsROBOT.png" 
-    alt="ALIENvsROBOT GitHub profile picture" 
-    style="width: 250px; height: auto;"
-  >
-</p>
-
 
 <!-- New animated banner -->
 <div align="center">
